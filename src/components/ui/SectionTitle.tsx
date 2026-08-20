@@ -1,0 +1,2 @@
+import type { ReactNode } from 'react';
+export function SectionTitle({eyebrow,title,children}:{eyebrow:string;title:string;children?:ReactNode}){return <div data-reveal className="mx-auto mb-12 max-w-3xl text-center"><p className="mb-3 text-sm uppercase tracking-[.35em] text-cyan-300">{eyebrow}</p><h2 className="text-3xl font-semibold md:text-5xl">{title}</h2>{children&&<p className="mt-5 text-slate-300">{children}</p>}</div>}

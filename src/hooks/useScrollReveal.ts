@@ -1,0 +1,2 @@
+import { useEffect } from 'react';import gsap from 'gsap';import { ScrollTrigger } from 'gsap/ScrollTrigger';
+export function useScrollReveal(){useEffect(()=>{gsap.registerPlugin(ScrollTrigger);const ctx=gsap.context(()=>{gsap.utils.toArray<HTMLElement>('[data-reveal]').forEach((el)=>gsap.fromTo(el,{opacity:0,y:36},{opacity:1,y:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 85%'}}));});return()=>ctx.revert()},[])}
